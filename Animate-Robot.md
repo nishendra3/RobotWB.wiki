@@ -2,21 +2,47 @@
 
 <img src="images/rbt_animateRobot.svg" width="28"> The **Animate Robot** command opens the joint-jog panel for a robot. Each joint has one row of controls. The robot follows in the 3D view.
 
-## Controls for each joint
+## Open the panel
 
-| Control | Function |
-|---|---|
-| Slider + value box | Set the joint value. Degrees for revolute joints, millimeters for sliders |
-| Min / max buttons | Go to the joint limit. The tooltip shows the limit value |
-| Flip checkbox | Invert the jog direction of this joint in the panel |
+1. Select the robot in the model tree.
 
-## Panel controls
+   ![Robot selected in the tree](images/04_anim/an01.png)
+
+2. Click the **Animate Robot** icon in the toolbar.
+
+   ![Animate Robot icon](images/04_anim/an02.png)
+
+3. The panel shows one row for each joint. There are two ways to jog: move a slider, or type a value.
+
+   ![Robot Animator panel](images/04_anim/an03.png)
+
+The joint limits come from the robot properties.
+
+## Jog with the sliders
+
+Drag a slider to move a joint. Or click the arrow buttons at the two ends of the slider. Each click moves the joint one step. Set the step in the **Step** box at the bottom. The tooltip of each arrow button shows the joint limit.
+
+![Sliders and Step box](images/04_anim/an04.png)
+
+Select **Flip** to invert the jog direction of that joint in the panel.
+
+![Flip check boxes](images/04_anim/an05.png)
+
+## Type a value
+
+Type a value in the **Value** column. The joint goes to that value. Units: degrees for revolute joints, millimeters for sliders.
+
+![Value column](images/04_anim/an06.png)
+
+## Panel buttons
+
+![Buttons at the bottom of the panel](images/04_anim/an07.png)
 
 | Control | Function |
 |---|---|
 | **Step** | Jog step size in joint units (° or mm) |
-| **Reset** | Set all joints back to their start values |
-| **Reload FPO** | Read the robot data again (for example, the stored joint directions) |
+| **Reset** | Set all the joints to 0 |
+| **Reload FPO** | Read the robot data again (the stored joint directions and limits) and refresh the panel. The robot does not move |
 | **Go Home** | Move all joints to the saved home pose |
 | **Set Home** | Keep the current pose as the home pose |
 | **Set Zero** | Make the current pose the zero pose ("mastering"). All joints read 0 at this pose. The limits and the home pose are relative to it. The Assembly joint dialog continues to show the raw values |
@@ -26,3 +52,4 @@
 - The panel writes the joint values to the assembly joints. The assembly solves again. Thus the pose is real, not only visual.
 - The panel applies the per-joint direction that the robot keeps. A positive slider movement always turns the joint in the same direction. See [[Joint Model|Joint-Model]].
 - You can also set the pose through the tool. Add a tool first ([[Define Tool|Define-Tool]]). Then pull the TCP sphere in the 3D view ([[Kinematics]]).
+- To control more than one robot, see [[Multi-Robot Control|Multi-Robot-Control]].
