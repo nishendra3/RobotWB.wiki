@@ -9,30 +9,30 @@ Two commands operate together. **Robot Trajectory** teaches and plays one trajec
 - With a **trajectory** selected: the command opens its panel.
 - Without a selection: the command uses the selected robot (or the only robot in the document) and makes a new Trajectory object.
 
-### Add waypoints
+### Open the panel
 
-| Button | Function |
-|---|---|
-| **Teach** | Record the current pose of the robot as a waypoint |
-| **Pick 3D** | Click model geometry in the 3D view to add waypoints |
-| **Add XYZ** | Type the coordinates for a new waypoint (X, Y, Z, Yaw, Pitch, Roll — robot coordinates) |
+1. Select the robot for the new trajectory.
 
-Tip: set the pose with [[Animate Robot|Animate-Robot]] or pull the TCP sphere. Then click **Teach**.
+   ![Robot selected in the tree](images/06_Traj/tr01.png)
 
-### Edit waypoints
+2. Click the **Robot Trajectory** icon in the toolbar.
 
-The table shows each waypoint with its name, mode, motion type, pace, and pose.
+   ![Robot Trajectory icon](images/06_Traj/tr01_1.png)
 
-| Button | Function |
-|---|---|
-| **Up / Down** | Move the selected waypoint in the sequence |
-| **Delete** | Remove the selected waypoint |
-| **Go to** | Move the robot to the selected waypoint |
-| **Update** | Record the current pose into the selected waypoint |
+3. The panel opens. It has three sections: the robot and the trajectory name, the waypoint table, and the playback controls.
 
-Each waypoint has a mode (**Joint** or **Cartesian**) and a motion type (**PTP** = point-to-point in joint space, **LIN** = linear in Cartesian space).
+   ![Trajectory panel with three sections](images/06_Traj/tr02.png)
+
+### Waypoints
+
+The waypoint table is the center of the panel. See these pages:
+
+- [[Waypoints|Trajectory-Waypoints]] — the table columns, the buttons, the pace units, and rows that are not valid.
+- [[Teach example|Trajectory-Teach-Example]] — a short trajectory, step by step.
 
 ### Playback
+
+![Playback section](images/06_Traj/tr02_3.png)
 
 | Control | Function |
 |---|---|

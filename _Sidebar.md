@@ -13,6 +13,8 @@
 - [[Define Tool|Define-Tool]]
 - [[Multi-Robot Control|Multi-Robot-Control]]
 - [[Trajectory]]
+  - [[Waypoints|Trajectory-Waypoints]]
+  - [[Teach example|Trajectory-Teach-Example]]
 - [[Scripting API|Scripting-API]]
 
 **Developer**
