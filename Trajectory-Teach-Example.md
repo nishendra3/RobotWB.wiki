@@ -1,4 +1,4 @@
-# Trajectory — Teach example
+# Example: Teaching a new trajectory
 
 Part of the [[Trajectory]] panel. This example teaches a short trajectory.
 

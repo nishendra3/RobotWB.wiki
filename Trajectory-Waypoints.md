@@ -1,4 +1,4 @@
-# Trajectory — Waypoints
+# Waypoints
 
 Part of the [[Trajectory]] panel. This page tells you how to add, examine, and correct waypoints.
 
