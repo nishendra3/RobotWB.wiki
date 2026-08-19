@@ -39,8 +39,8 @@ Select the flange face on the robot in the 3D view. Then click **Pick Robot Flan
 
 The Tool object has a `TCP_drag_frame` property in the properties panel. It has two values:
 
-- **World** — the TCP frame stays parallel with the world axes.
-- **Tool** — the TCP frame is local to the robot flange. It turns with the tool.
+- **World**: the TCP frame stays parallel with the world axes.
+- **Tool**: the TCP frame is local to the robot flange. It turns with the tool.
 
 ![TCP_drag_frame property](images/05_Tool/t4.png)
 

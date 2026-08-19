@@ -10,4 +10,4 @@ The robot is complete.
 
 **Cancel** removes the robot and all imported parts.
 
-Back: [[Step 3 — Define joints|Define-Robot-3-Define-Joints]] · Next: [[Animate Robot|Animate-Robot]]
+Back: [[Step 3: Define joints|Define-Robot-3-Define-Joints]] · Next: [[Animate Robot|Animate-Robot]]

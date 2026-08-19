@@ -113,4 +113,4 @@ When all the joints are complete, click **Next**.
 - **Clear faces** removes the pending face selections.
 - If a warning about **InertialCS** shows: the automatic datum of a face can point in the wrong direction. Select a circular edge (**Concentric**) as an alternative.
 
-Back: [[Step 2 — Insert parts|Define-Robot-2-Insert-Parts]] · Next: [[Step 4 — Review and finish|Define-Robot-4-Review-Finish]]
+Back: [[Step 2: Insert parts|Define-Robot-2-Insert-Parts]] · Next: [[Step 4: Review and finish|Define-Robot-4-Review-Finish]]

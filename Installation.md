@@ -1,8 +1,8 @@
 ## Requirements
 
-- **FreeCAD 1.0 or later** — the addon uses the included Assembly workbench.
-- **Python 3.11** — FreeCAD includes it. You do not install it.
-- **Kinematics backend** — the default backend (`numpy_dls`) has no external dependency. The other backends are optional, see below.
+- **FreeCAD 1.0 or later**: the addon uses the included Assembly workbench.
+- **Python 3.11**: FreeCAD includes it. You do not install it.
+- **Kinematics backend**: the default backend (`numpy_dls`) has no external dependency. The other backends are optional, see below.
 
 ## Find your Mod folder
 
@@ -17,14 +17,14 @@ App.getUserAppDataDir()
 
 Usual Windows path: `%APPDATA%\FreeCAD\Mod`.
 
-## Option A — stable release
+## Option A: stable release
 
 1. Download the last release zip from the [releases page](https://github.com/nishendra3/RobotWB/releases).
 2. Extract it into the `Mod` folder. Make sure that this path exists:
    `.../Mod/Robot_tools/freecad/Robot_tools`
 3. Start FreeCAD again.
 
-## Option B — development version
+## Option B: development version
 
 Clone the repository into the `Mod` folder:
 
@@ -37,7 +37,7 @@ Start FreeCAD again.
 
 ## Make sure that the install is correct
 
-After the restart, the **Robot Tools Toolbar** shows in the GUI. The toolbar is global — it shows in all workbenches. If it does not show, right-click the toolbar area. Then set **Robot Tools Toolbar** to on.
+After the restart, the **Robot Tools Toolbar** shows in the GUI. The toolbar is global. It shows in all workbenches. If it does not show, right-click the toolbar area. Then set **Robot Tools Toolbar** to on.
 
 ## Optional kinematics backends
 

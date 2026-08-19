@@ -31,7 +31,7 @@ The table has these columns:
 |---|---|
 | **Teach** | Record the current pose of the robot as a waypoint |
 | **Pick 3D** | Click model geometry in the 3D view to add waypoints |
-| **Add XYZ** | Type the coordinates for a new waypoint (X, Y, Z, Yaw, Pitch, Roll — robot coordinates) |
+| **Add XYZ** | Type the coordinates for a new waypoint (X, Y, Z, Yaw, Pitch, Roll, in robot coordinates) |
 
 Tip: set the pose with [[Animate Robot|Animate-Robot]] or pull the TCP sphere. Then click **Teach**.
 
@@ -70,7 +70,7 @@ A red row shows a waypoint that is not valid.
 
 ![Red row](images/06_Traj/tr05.png)
 
-Hold the pointer above the row. The tooltip shows the cause — for example, a joint limit or a speed that is not sufficient.
+Hold the pointer above the row. The tooltip shows the cause, for example a joint limit or a speed that is not sufficient.
 
 ![Tooltip with the cause](images/06_Traj/t3.png)
 

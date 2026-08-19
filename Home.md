@@ -19,15 +19,15 @@ The addon installs a **global toolbar** with the name "Robot Tools Toolbar". The
 
 ## First steps
 
-1. [[Installation]] — put the addon in your `Mod` folder.
-2. [[Quick Start\|Quick-Start]] — make your first robot and move it.
-3. [[Scripting API\|Scripting-API]] — control robots from Python.
+1. [[Installation]]: put the addon in your `Mod` folder.
+2. [[Quick Start\|Quick-Start]]: make your first robot and move it.
+3. [[Scripting API\|Scripting-API]]: control robots from Python.
 
 ## Developer documentation
 
-- [[Architecture]] — objects, modules, and package layout
-- [[Joint Model\|Joint-Model]] — BaseFrame root, joint values, per-joint direction
-- [[Kinematics]] — FK/IK pipeline and the backend system
+- [[Architecture]]: objects, modules, and package layout
+- [[Joint Model\|Joint-Model]]: BaseFrame root, joint values, per-joint direction
+- [[Kinematics]]: FK/IK pipeline and the backend system
 
 ## Source and license
 

@@ -12,4 +12,4 @@
 
    ![Next button](images/02_createRob/S1_3.png)
 
-Next: [[Step 2 — Insert parts|Define-Robot-2-Insert-Parts]]
+Next: [[Step 2: Insert parts|Define-Robot-2-Insert-Parts]]

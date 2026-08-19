@@ -5,7 +5,7 @@ For developers. Paths are relative to the Python package `freecad/Robot_tools/`.
 - A robot is a standard **Assembly-workbench assembly** in a `Robot` FeaturePython wrapper ("Robot_FPO"). The `Robot` class is in `App/rbt_robot.py`. The ViewProvider is in `Gui/vp_rbt_robot.py`.
 - The model is **single-document**: the parts, the `Robot_Assembly`, the `Robot` object, and the joints all live in the active document. The wizard merges part files into it with `mergeProject`.
 - The **Define Robot** task panel (`Gui/taskpanel_rbt_creator.py`) contains no FreeCAD mutation logic. It sends all document changes to the UI-free `RobotCreator` core: `App/rbt_creator.py` plus `rbt_creator_asm.py`, `rbt_creator_jnt.py`, `rbt_creator_geom.py`.
-- The base/ground and placement-sync logic is in `App/rbt_placement.py`. Each robot roots at an editable `BaseFrame` coordinate system — see [[Joint Model|Joint-Model]].
+- The base/ground and placement-sync logic is in `App/rbt_placement.py`. Each robot roots at an editable `BaseFrame` coordinate system. See [[Joint Model|Joint-Model]].
 - The toolbar is a **global custom toolbar**. `init_gui.py` makes it from parameters. There is no separate workbench class. The commands live in `Gui/rbt_commands.py`.
 
 ## Package layout
@@ -14,11 +14,11 @@ For developers. Paths are relative to the Python package `freecad/Robot_tools/`.
 |---|---|
 | `init_gui.py` | Registers the commands, makes the global toolbar |
 | `rbt_locator.py` | Resource locator (package root) |
-| `App/rbt_api.py` | Public scripting API — see [[Scripting API|Scripting-API]] |
+| `App/rbt_api.py` | Public scripting API. See [[Scripting API|Scripting-API]] |
 | `App/rbt_robot.py` | `Robot` FPO class, `is_robot`, `all_robots` |
 | `App/rbt_creator*.py` | UI-free robot construction core |
 | `App/rbt_placement.py` | BaseFrame, grounding, placement sync, `base_link`, `chain_root` |
-| `App/rbt_kine*.py`, `backends/` | Kinematics — see [[Kinematics]] |
+| `App/rbt_kine*.py`, `backends/` | Kinematics. See [[Kinematics]] |
 | `App/rbt_tool.py` | Tool FPO with TCP |
 | `App/rbt_traj.py`, `App/rbt_traj_types.py` | Trajectory FPO, waypoint types |
 | `App/rbt_global_constants.py` | Constants (`DEFAULT_KIN_LIB`, `PIP_HINTS`, names) |
@@ -36,4 +36,4 @@ For developers. Paths are relative to the Python package `freecad/Robot_tools/`.
 
 ## Transactions
 
-Each panel opens a document transaction at the start. **OK** commits the transaction. **Cancel** discards it — a canceled wizard makes no change to the document.
+Each panel opens a document transaction at the start. **OK** commits the transaction. **Cancel** discards it. A canceled wizard makes no change to the document.

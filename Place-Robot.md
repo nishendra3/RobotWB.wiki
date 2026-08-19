@@ -1,4 +1,4 @@
-You can move and turn the full robot in the document. The joint values do not change. The command moves the robot's base frame — see [[Joint Model|Joint-Model]].
+You can move and turn the full robot in the document. The joint values do not change. The command moves the robot's base frame. See [[Joint Model|Joint-Model]].
 
 ## Open the transform panel
 
@@ -37,4 +37,4 @@ The triad shows at the robot base in the 3D view.
 
 - The new position goes to the robot's `BasePlacement`. The robot keeps its pose.
 - You can also type the position: select the **BaseFrame** in the tree and change its placement, or set `BasePlacement` in the robot properties.
-- From Python: `get_robot().base = App.Placement(...)` — see [[Scripting API|Scripting-API]].
+- From Python: `get_robot().base = App.Placement(...)`. See [[Scripting API|Scripting-API]].

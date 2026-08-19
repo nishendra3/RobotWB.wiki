@@ -25,8 +25,8 @@ Two commands operate together. **Robot Trajectory** teaches and plays one trajec
 
 The waypoint table is the center of the panel. See these pages:
 
-- [[Waypoints|Trajectory-Waypoints]] — the table columns, the buttons, the pace units, and rows that are not valid.
-- [[Teach example|Trajectory-Teach-Example]] — a short trajectory, step by step.
+- [[Waypoints|Trajectory-Waypoints]]: the table columns, the buttons, the pace units, and rows that are not valid.
+- [[Teach example|Trajectory-Teach-Example]]: a short trajectory, step by step.
 
 ### Playback
 

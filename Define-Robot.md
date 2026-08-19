@@ -12,10 +12,10 @@ The wizard does all work in one transaction. **OK** keeps the robot. **Cancel** 
 
 ## The four steps
 
-1. [[Step 1 — Import components|Define-Robot-1-Import]] — merge the parts file into the document.
-2. [[Step 2 — Insert parts|Define-Robot-2-Insert-Parts]] — put the links into the assembly.
-3. [[Step 3 — Define joints|Define-Robot-3-Define-Joints]] — ground the base link, then connect the links.
-4. [[Step 4 — Review and finish|Define-Robot-4-Review-Finish]] — examine the joints and keep the robot.
+1. [[Step 1: Import components|Define-Robot-1-Import]]: merge the parts file into the document.
+2. [[Step 2: Insert parts|Define-Robot-2-Insert-Parts]]: put the links into the assembly.
+3. [[Step 3: Define joints|Define-Robot-3-Define-Joints]]: ground the base link, then connect the links.
+4. [[Step 4: Review and finish|Define-Robot-4-Review-Finish]]: examine the joints and keep the robot.
 
 ## Result
 
@@ -25,10 +25,10 @@ The document then contains:
 - a `Robot_Assembly` with the joints,
 - a `Robot` object that wraps the assembly and holds the joint values.
 
-The wizard also makes an editable **BaseFrame** coordinate system at the assembly root. Move the BaseFrame to move the full robot — see [[Place Robot|Place-Robot]] and [[Joint Model|Joint-Model]].
+The wizard also makes an editable **BaseFrame** coordinate system at the assembly root. Move the BaseFrame to move the full robot. See [[Place Robot|Place-Robot]] and [[Joint Model|Joint-Model]].
 
 ## Tip
 
 To change a robot later, select it and start **Define Robot** again. The wizard opens in edit mode.
 
-Next: [[Step 1 — Import components|Define-Robot-1-Import]]
+Next: [[Step 1: Import components|Define-Robot-1-Import]]

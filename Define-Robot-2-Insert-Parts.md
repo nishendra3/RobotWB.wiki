@@ -12,4 +12,4 @@
 
    ![All parts inserted](images/02_createRob/S2_2.png)
 
-Back: [[Step 1 — Import components|Define-Robot-1-Import]] · Next: [[Step 3 — Define joints|Define-Robot-3-Define-Joints]]
+Back: [[Step 1: Import components|Define-Robot-1-Import]] · Next: [[Step 3: Define joints|Define-Robot-3-Define-Joints]]
