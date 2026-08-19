@@ -1,5 +1,3 @@
-# Scripting API
-
 You can control robots from the Python console and from macros. The module `App/rbt_api.py` is the public API.
 
 ```python

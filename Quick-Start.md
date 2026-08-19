@@ -1,5 +1,3 @@
-# Quick Start
-
 Make your first robot and move it. Before you start, complete the [[Installation]].
 
 ## 1. Prepare a document

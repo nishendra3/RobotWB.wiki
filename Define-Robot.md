@@ -1,5 +1,3 @@
-# Define Robot
-
 <img src="images/rbt_createRobot.svg" width="28"> The **Define Robot** command makes a Robot object from CAD parts. The command opens a wizard with 4 steps in the task panel.
 
 The wizard does all work in one transaction. **OK** keeps the robot. **Cancel** removes all changes.

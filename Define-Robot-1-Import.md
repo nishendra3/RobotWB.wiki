@@ -1,6 +1,4 @@
-# Define Robot — Step 1 of 4: Import components
-
-Part of the [[Define Robot|Define-Robot]] wizard. In this step, you merge the parts file into the document.
+**Step 1 of 4** of the [[Define Robot|Define-Robot]] wizard. In this step, you merge the parts file into the document.
 
 1. Click **Import Parts**.
 

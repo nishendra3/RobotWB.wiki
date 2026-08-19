@@ -1,6 +1,4 @@
-# Define Robot — Step 2 of 4: Insert parts
-
-Part of the [[Define Robot|Define-Robot]] wizard. In this step, you put the links into the robot assembly.
+**Step 2 of 4** of the [[Define Robot|Define-Robot]] wizard. In this step, you put the links into the robot assembly.
 
 1. The panel shows the imported parts in a tree. **Double-click** a part to insert it. **Right-click** an inserted part to remove it.
 

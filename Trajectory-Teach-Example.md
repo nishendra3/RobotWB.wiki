@@ -1,5 +1,3 @@
-# Example: Teaching a new trajectory
-
 Part of the [[Trajectory]] panel. This example teaches a short trajectory.
 
 1. Move the robot to the first point. Pull the TCP, or use [[Animate Robot|Animate-Robot]]. Then click **Teach**. The panel adds a waypoint.

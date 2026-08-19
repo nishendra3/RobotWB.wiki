@@ -1,5 +1,3 @@
-# Joint Model
-
 For developers. How the addon attaches a robot to the ground, and where it keeps the joint values.
 
 ## BaseFrame root

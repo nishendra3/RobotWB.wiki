@@ -1,5 +1,3 @@
-# Animate Robot
-
 <img src="images/rbt_animateRobot.svg" width="28"> The **Animate Robot** command opens the joint-jog panel for a robot. Each joint has one row of controls. The robot follows in the 3D view.
 
 ## Open the panel

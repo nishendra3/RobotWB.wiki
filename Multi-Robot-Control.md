@@ -1,5 +1,3 @@
-# Multi-Robot Control
-
 <img src="images/rbt_multiControl.svg" width="28"> The **Multi-Robot Control** command controls all the robots in the document from one panel.
 
 ## Open the panel

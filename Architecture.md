@@ -1,5 +1,3 @@
-# Architecture
-
 For developers. Paths are relative to the Python package `freecad/Robot_tools/`.
 
 ## Core model

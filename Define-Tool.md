@@ -1,5 +1,3 @@
-# Define Tool
-
 <img src="images/rbt_definetool.svg" width="28"> The **Define Tool** command makes a Tool object on the active robot and sets its TCP (Tool Center Point). The command is available only when the document contains a robot.
 
 To edit a tool, select it. Then start the command again. **OK** keeps the changes. **Cancel** removes them.

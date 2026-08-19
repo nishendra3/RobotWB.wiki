@@ -1,6 +1,4 @@
-# Define Robot — Step 4 of 4: Review and finish
-
-Part of the [[Define Robot|Define-Robot]] wizard. In this step, you examine the joints and keep the robot.
+**Step 4 of 4** of the [[Define Robot|Define-Robot]] wizard. In this step, you examine the joints and keep the robot.
 
 Examine the joint table. Then click **OK** at the top of the panel.
 

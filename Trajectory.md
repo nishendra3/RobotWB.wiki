@@ -1,5 +1,3 @@
-# Trajectory
-
 Two commands operate together. **Robot Trajectory** teaches and plays one trajectory. **Trajectory Player** plays the trajectories of all the robots on one clock.
 
 ## Robot Trajectory

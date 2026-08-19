@@ -1,5 +1,3 @@
-# Installation
-
 ## Requirements
 
 - **FreeCAD 1.0 or later** — the addon uses the included Assembly workbench.

@@ -1,6 +1,4 @@
-# Define Robot — Step 3 of 4: Define joints
-
-Part of the [[Define Robot|Define-Robot]] wizard. Joints connect the links through pairs of faces. Make the base joint first. Then connect the links in sequence from the base to the tip.
+**Step 3 of 4** of the [[Define Robot|Define-Robot]] wizard. Joints connect the links through pairs of faces. Make the base joint first. Then connect the links in sequence from the base to the tip.
 
 ## Prepare the model tree
 

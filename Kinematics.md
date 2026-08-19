@@ -1,5 +1,3 @@
-# Kinematics
-
 For developers. The FK/IK pipeline and the backend system.
 
 ## IK drag pipeline
