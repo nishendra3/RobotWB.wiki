@@ -19,10 +19,10 @@ To edit a tool, select it. Then start the command again. The panel opens as **Ed
 | Field | Function |
 |---|---|
 | **Name** | Label of the new Tool object (fixed when you edit) |
-| **Robot Flange** — Pick Robot Flange | The face on the robot where the tool flange mates |
-| **Tool Shape** — Pick Tool CAD | Import a shape file for the tool geometry |
-| **Tool Flange** — Pick Tool Flange | The face on the tool that mates to the robot flange |
-| **TCP** — Pick TCP | A reference on the tool geometry that sets the TCP location |
+| **Robot Flange** (Pick Robot Flange) | The face on the robot where the tool flange mates |
+| **Tool Shape** (Pick Tool CAD) | Import a shape file for the tool geometry |
+| **Tool Flange**  (Pick Tool Flange) | The face on the tool that mates to the robot flange |
+| **TCP** (Pick TCP) | A reference on the tool geometry that sets the TCP location |
 | **Tool Offset** (X, Y, Z, W, P, R) | Position of the tool on the robot flange |
 | **TCP Offset** (X, Y, Z, W, P, R) | Position of the TCP on the tool |
 | **Mass** | Tool mass |

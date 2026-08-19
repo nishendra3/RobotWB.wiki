@@ -25,7 +25,7 @@ The document then contains:
 - a `Robot_Assembly` with the joints,
 - a `Robot` object that wraps the assembly and holds the joint values.
 
-The wizard also makes an editable **BaseFrame** coordinate system at the assembly root. Move the BaseFrame to move the full robot. See [[Joint Model|Joint-Model]].
+The wizard also makes an editable **BaseFrame** coordinate system at the assembly root. Move the BaseFrame to move the full robot — see [[Place Robot|Place-Robot]] and [[Joint Model|Joint-Model]].
 
 ## Tip
 
