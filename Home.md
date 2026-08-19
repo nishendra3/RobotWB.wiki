@@ -31,6 +31,5 @@ The addon installs a **global toolbar** with the name "Robot Tools Toolbar". The
 
 ## Source and license
 
-- Fork: https://github.com/nishendra3/RobotWB
-- Upstream: https://github.com/onekk/robot_tools
+- Code: https://github.com/nishendra3/RobotWB
 - License: LGPL 2.1
