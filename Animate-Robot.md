@@ -36,12 +36,19 @@ Type a value in the **Value** column. The joint goes to that value. Units: degre
 
 The limits are properties of each assembly joint, not of the robot object.
 
-1. In the model tree, expand the robot assembly and open its **Joints** group.
-2. Select a joint.
-3. In the property editor, set the limits:
-   - Revolute joint: set **EnableAngleMin** and **EnableAngleMax** to true. Then set **AngleMin** and **AngleMax** (degrees).
-   - Slider joint: set **EnableLengthMin** and **EnableLengthMax** to true. Then set **LengthMin** and **LengthMax** (millimeters).
-4. Click **Reload FPO** in the panel. The sliders and the arrow tooltips show the new limits.
+1. In the model tree, expand the robot assembly and open its **Joints** group. Select the joint.
+
+   ![Joint 1 selected in the tree](images/04_anim/al01.png)
+
+2. In the property editor, open the **Limits** group and set the limits:
+   - Revolute joint: set the **Enable Angle Min** and **Enable Angle Max** boxes. Then set **Angle Min** and **Angle Max** (degrees).
+   - Slider joint: set the **Enable Length Min** and **Enable Length Max** boxes. Then set **Length Min** and **Length Max** (millimeters).
+
+   ![Limits group of the joint properties](images/04_anim/al02.png)
+
+3. Click **Reload FPO** in the panel. The slider and the arrow tooltips show the new limits. In this example, J1 can go only to -90°.
+
+   ![Panel row with the new limit](images/04_anim/al03.png)
 
 A joint without enabled limits gets the default range: ±180° for a revolute joint, ±500 mm for a slider.
 
