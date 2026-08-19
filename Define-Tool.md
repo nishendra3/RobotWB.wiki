@@ -2,7 +2,7 @@
 
 To edit a tool, select it. Then start the command again. The panel opens as **Edit Tool & TCP** and the name is fixed. **OK** keeps the changes. **Cancel** removes them.
 
-![Edit Tool & TCP panel](images/05_Tool/t5.png)
+<!-- ![Edit Tool & TCP panel](images/05_Tool/t5.png) -->
 
 ## Open the panel
 
