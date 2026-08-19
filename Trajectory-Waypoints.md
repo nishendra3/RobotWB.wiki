@@ -54,6 +54,8 @@ Select the motion type for each waypoint: **PTP** or **LIN**.
 
 ![Motion dropdown with PTP and LIN](images/06_Traj/t6.png)
 
+The pace of a new waypoint comes from the robot's speed properties (`PtpSpeedDefault`, `LinSpeedDefault`). See [[Trajectory]].
+
 The unit of the pace changes with the motion type:
 
 - **LIN**: speed in `mm/s`, or time in `sec`.

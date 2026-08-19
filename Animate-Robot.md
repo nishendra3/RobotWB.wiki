@@ -14,7 +14,7 @@
 
    ![Robot Animator panel](images/04_anim/an03.png)
 
-The joint limits come from the robot properties.
+The joint limits come from the assembly joints. See *Set the joint limits* below.
 
 ## Jog with the sliders
 
@@ -31,6 +31,19 @@ Select **Flip** to invert the jog direction of that joint in the panel.
 Type a value in the **Value** column. The joint goes to that value. Units: degrees for revolute joints, millimeters for sliders.
 
 ![Value column](images/04_anim/an06.png)
+
+## Set the joint limits
+
+The limits are properties of each assembly joint, not of the robot object.
+
+1. In the model tree, expand the robot assembly and open its **Joints** group.
+2. Select a joint.
+3. In the property editor, set the limits:
+   - Revolute joint: set **EnableAngleMin** and **EnableAngleMax** to true. Then set **AngleMin** and **AngleMax** (degrees).
+   - Slider joint: set **EnableLengthMin** and **EnableLengthMax** to true. Then set **LengthMin** and **LengthMax** (millimeters).
+4. Click **Reload FPO** in the panel. The sliders and the arrow tooltips show the new limits.
+
+A joint without enabled limits gets the default range: ±180° for a revolute joint, ±500 mm for a slider.
 
 ## Panel buttons
 

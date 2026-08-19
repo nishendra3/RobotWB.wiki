@@ -40,6 +40,19 @@ The waypoint table is the center of the panel. See these pages:
 
 The trajectory keeps the waypoints as JSON in its `WaypointsJson` property. Thus they save with the document.
 
+### Speed and preview properties
+
+These properties control the speeds and the path preview. Select the robot or the trajectory in the tree to see them.
+
+| Property | On | Function |
+|---|---|---|
+| `PtpSpeedDefault` | Robot (Kinematics group) | Pace of a new PTP waypoint, % of the maximum speed |
+| `LinSpeedDefault` | Robot (Kinematics group) | Pace of a new LIN waypoint, mm/s |
+| `SpeedOverride` | Robot (Kinematics group) | Global speed scale for the plan, 1 to 100 % |
+| `PreviewSamples` | Trajectory (Display group) | Path preview points for each segment |
+
+Note the difference: **Scale** in the panel changes only the playback preview. `SpeedOverride` changes the plan and its duration.
+
 ## Trajectory Player
 
 <img src="images/rbt_multiPanel.svg" width="28"> The **Trajectory Player** command plays the trajectories of **all** the robots in the document on one clock. The command is available when at least one trajectory has more than one waypoint.
