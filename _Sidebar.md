@@ -16,10 +16,13 @@
 - [[Trajectory]]
   - [[Waypoints|Trajectory-Waypoints]]
   - [[Teach example|Trajectory-Teach-Example]]
-- [[Scripting API|Scripting-API]]
 
 **Developer**
 
+- [[Scripting API|Scripting-API]]
+  - [[RobotApi|Scripting-RobotApi]]
+  - [[TrajectoryApi|Scripting-TrajectoryApi]]
+  - [[RobotBuilder|Scripting-RobotBuilder]]
 - [[Architecture]]
 - [[Joint Model|Joint-Model]]
 - [[Kinematics]]
