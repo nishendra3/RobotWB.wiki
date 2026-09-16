@@ -1,7 +1,7 @@
 You can control robots from the Python console and from macros. The module `App/rbt_api.py` is the public API.
 
 ```python
-from freecad.Robot_tools.App.rbt_api import get_robot, get_robots
+from freecad.robotics.App.rbt_api import get_robot, get_robots
 ```
 
 All values at the API boundary are **millimeters and degrees**. Placements are `App.Placement` objects in world coordinates. Errors raise `RbtError` (`RbtInputError`, `RbtDocError`).

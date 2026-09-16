@@ -17,11 +17,11 @@ App.getUserAppDataDir()
 
 Usual Windows path: `%APPDATA%\FreeCAD\Mod`.
 
-## Option A: stable release
+## Option A: stable release [tbd in future, use dev version for now]
 
 1. Download the last release zip from the [releases page](https://github.com/nishendra3/RobotWB/releases).
 2. Extract it into the `Mod` folder. Make sure that this path exists:
-   `.../Mod/Robot_tools/freecad/Robot_tools`
+   `.../Mod/Robotics/freecad/robotics`
 3. Start FreeCAD again.
 
 ## Option B: development version
@@ -30,7 +30,7 @@ Clone the repository into the `Mod` folder:
 
 ```bash
 cd <your Mod folder>
-git clone https://github.com/nishendra3/RobotWB.git Robot_tools
+git clone https://github.com/nishendra3/RobotWB.git Robotics
 ```
 
 Start FreeCAD again.

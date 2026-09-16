@@ -1,7 +1,7 @@
 Part of the [[Scripting API|Scripting-API]]. `RobotApi` wraps one Robot object.
 
 ```python
-from freecad.Robot_tools.App.rbt_api import get_robot
+from freecad.robotics.App.rbt_api import get_robot
 rob = get_robot()
 ```
 

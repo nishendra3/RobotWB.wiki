@@ -1,7 +1,7 @@
 Part of the [[Scripting API|Scripting-API]]. `RobotBuilder` is the script equivalent of the [[Define Robot|Define-Robot]] wizard: parts, base, joints, finish.
 
 ```python
-from freecad.Robot_tools.App.rbt_api import RobotBuilder, FIXED, REVOLUTE
+from freecad.robotics.App.rbt_api import RobotBuilder, FIXED, REVOLUTE
 ```
 
 ## Members

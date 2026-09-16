@@ -1,4 +1,4 @@
-For developers. Paths are relative to the Python package `freecad/Robot_tools/`.
+For developers. Paths are relative to the Python package `freecad/robotics/`.
 
 ## Core model
 

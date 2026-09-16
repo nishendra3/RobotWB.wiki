@@ -1,7 +1,7 @@
 Part of the [[Scripting API|Scripting-API]]. `TrajectoryApi` wraps one Trajectory object. See [[Trajectory]] for the panel.
 
 ```python
-from freecad.Robot_tools.App.rbt_api import get_robot
+from freecad.robotics.App.rbt_api import get_robot
 rob = get_robot()
 traj = rob.add_trajectory()        # or: traj = rob.trajectories[0]
 ```
@@ -25,7 +25,7 @@ Motion types: `PTP` (point-to-point in joint space) and `LIN` (linear in Cartesi
 ## Teach a trajectory
 
 ```python
-from freecad.Robot_tools.App.rbt_api import LIN
+from freecad.robotics.App.rbt_api import LIN
 
 traj.teach("start")
 
